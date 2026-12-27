@@ -42,6 +42,8 @@ Now I'm eyeing game development. I've been teaching machines to think, so they'v
 ---
 
 
+*"I have a plan, Arthur. The plan is more commits."*
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LekitYadav/LekitYadav/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LekitYadav/LekitYadav/output/snake.svg" />
