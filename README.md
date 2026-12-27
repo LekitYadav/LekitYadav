@@ -39,8 +39,6 @@ I build ML and NLP systems — recommenders, conversational AI, tools that chew 
 
 ---
 
-*"Ideas in. Products out."*
-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LekitYadav/LekitYadav/output/snake-dark.svg" />
