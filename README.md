@@ -39,3 +39,10 @@ I build ML and NLP-powered applications — recommendation systems, conversation
 ---
 
 *"Ideas in. Products out."*
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LekitYadav/LekitYadav/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LekitYadav/LekitYadav/output/snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/LekitYadav/LekitYadav/output/snake.svg" />
+</picture>
