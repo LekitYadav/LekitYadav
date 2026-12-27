@@ -4,7 +4,9 @@
 
 Certificates bore me. Building things that think, break, and come back smarter — that's the addiction.
 
-I build ML and NLP systems — recommenders, conversational AI, tools that chew through messy data and spit out answers. I don't follow roadmaps, I wander off them: exploring whatever looks interesting, breaking it open to see how it ticks, then building my own twisted version. Next rabbit hole I'm diving into headfirst: game development — because if I can teach machines to think, I might as well teach them to play.
+I build ML and NLP systems: recommenders that guess what you want, chatbots that talk back, and tools that turn messy data into actual answers. My learning roadmap? I had one. I wandered off somewhere around step two, took something apart to see how it worked, and built my own slightly unhinged version.
+
+Now I'm eyeing game development. I've been teaching machines to think, so they've earned some playtime.
 
 ## Currently Learning
 
