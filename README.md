@@ -2,9 +2,9 @@
 
 ### B.Tech CSE (AI & ML) Student @ SGT University
 
-Not here to collect certificates. Here to build AI products.
+Certificates bore me. Building things that think, break, and come back smarter — that's the addiction.
 
-I build ML and NLP-powered applications — recommendation systems, conversational AI and data analysis tools that solve real-world problems. Currently looking for a software development or AI internship where I can apply these skills and keep learning by shipping.
+I build ML and NLP systems — recommenders, conversational AI, tools that chew through messy data and spit out answers. I don't follow roadmaps, I wander off them: exploring whatever looks interesting, breaking it open to see how it ticks, then building my own twisted version. Next rabbit hole I'm diving into headfirst: game development — because if I can teach machines to think, I might as well teach them to play.
 
 ## Currently Learning
 
@@ -13,6 +13,7 @@ I build ML and NLP-powered applications — recommendation systems, conversation
 - RAG, AI agents and open-source AI tools
 - Data Structures & Algorithms
 - Cloud infrastructure on Microsoft Azure
+- Game development — exploring, experimenting, eventually shipping
 
 ## Tech Stack
 
