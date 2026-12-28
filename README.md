@@ -2,7 +2,7 @@
 
 ### B.Tech CSE (AI & ML) Student @ SGT University
 
-Diogenes needed only a jar. My model needs 16 GB of VRAM and still hasn't found an honest answer.
+Diogenes needed a barrel and a lamp. I need a segfault and a stack trace.
 
 I build ML and NLP systems: recommenders that guess what you want, chatbots that talk back, and tools that turn messy data into actual answers. My learning roadmap? I had one. I wandered off somewhere around step two, took something apart to see how it worked, and built my own slightly unhinged version.
 
